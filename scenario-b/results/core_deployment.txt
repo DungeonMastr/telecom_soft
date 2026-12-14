@@ -1,0 +1,14 @@
+NAME      IMAGE            COMMAND                  SERVICE   CREATED         STATUS         PORTS
+amf       docker_open5gs   "/open5gs_init.sh"       amf       3 minutes ago   Up 3 minutes   7777/tcp, 9091/tcp, 38412/sctp
+ausf      docker_open5gs   "/open5gs_init.sh"       ausf      3 minutes ago   Up 3 minutes   7777/tcp
+bsf       docker_open5gs   "/open5gs_init.sh"       bsf       3 minutes ago   Up 3 minutes   7777/tcp
+mongo     mongo:6.0        "docker-entrypoint.s…"   mongo     3 minutes ago   Up 3 minutes   27017/tcp, 27017/udp
+nrf       docker_open5gs   "/open5gs_init.sh"       nrf       3 minutes ago   Up 3 minutes   7777/tcp
+nssf      docker_open5gs   "/open5gs_init.sh"       nssf      3 minutes ago   Up 3 minutes   7777/tcp
+pcf       docker_open5gs   "/open5gs_init.sh"       pcf       3 minutes ago   Up 3 minutes   7777/tcp, 9091/tcp
+scp       docker_open5gs   "/open5gs_init.sh"       scp       3 minutes ago   Up 3 minutes   7777/tcp
+smf       docker_open5gs   "/open5gs_init.sh"       smf       3 minutes ago   Up 3 minutes   3868/sctp, 3868/tcp, 5868/tcp, 2123/udp, 7777/tcp, 8805/udp, 5868/sctp, 9091/tcp
+udm       docker_open5gs   "/open5gs_init.sh"       udm       3 minutes ago   Up 3 minutes   7777/tcp
+udr       docker_open5gs   "/open5gs_init.sh"       udr       3 minutes ago   Up 3 minutes   7777/tcp
+upf       docker_open5gs   "/open5gs_init.sh"       upf       3 minutes ago   Up 3 minutes   2152/udp, 8805/udp, 9091/tcp
+webui     docker_open5gs   "/open5gs_init.sh"       webui     3 minutes ago   Up 3 minutes   0.0.0.0:9999->9999/tcp, [::]:9999->9999/tcp

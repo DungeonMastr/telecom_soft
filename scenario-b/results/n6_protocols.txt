@@ -1,0 +1,20 @@
+
+===================================================================
+Protocol Hierarchy Statistics
+Filter: 
+
+eth                                      frames:85989 bytes:86574807
+  ip                                     frames:85983 bytes:86574555
+    icmp                                 frames:20 bytes:1960
+    tcp                                  frames:70338 bytes:67168737
+      http                               frames:3 bytes:1406
+        _ws.short                        frames:2 bytes:1267
+      iperf3                             frames:46650 bytes:65556145
+        data                             frames:46613 bytes:65551970
+        _ws.short                        frames:4 bytes:1541
+        _ws.unreassembled                frames:12 bytes:822
+    udp                                  frames:15625 bytes:19403858
+      iperf3                             frames:15625 bytes:19403858
+        data                             frames:15623 bytes:19403766
+  arp                                    frames:6 bytes:252
+===================================================================

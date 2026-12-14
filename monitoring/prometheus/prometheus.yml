@@ -10,3 +10,19 @@ scrape_configs:
   - job_name: 'telecom-metrics'
     static_configs:
       - targets: ['node-exporter:9100']
+
+  - job_name: 'open5gs-amf'
+    static_configs:
+      - targets: ['172.22.0.10:9091']
+
+  - job_name: 'open5gs-smf'
+    static_configs:
+      - targets: ['172.22.0.7:9091']
+
+  - job_name: 'open5gs-upf'
+    static_configs:
+      - targets: ['172.22.0.8:9091']
+
+  - job_name: 'open5gs-pcf'
+    static_configs:
+      - targets: ['172.22.0.27:9091']

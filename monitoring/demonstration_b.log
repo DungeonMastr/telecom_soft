@@ -1,0 +1,66 @@
+baseline 2026-12-14T16:53:52+02:00
+qdisc noqueue 0: root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc noqueue 0: root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+n3_delay 2026-12-14T16:55:47+02:00
+qdisc prio 1: root refcnt 13 bands 3 priomap 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+ Sent 281702001 bytes 264195 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 30: parent 1:3 limit 1000 delay 50ms
+ Sent 273717138 bytes 199284 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc noqueue 0: root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+n3_loss 2026-12-14T16:57:42+02:00
+qdisc prio 1: root refcnt 13 bands 3 priomap 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+ Sent 372014975 bytes 352722 pkt (dropped 2631, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 30: parent 1:3 limit 1000 loss 1%
+ Sent 360460918 bytes 257532 pkt (dropped 2631, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc noqueue 0: root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+n3_rate 2026-12-14T16:59:36+02:00
+qdisc prio 1: root refcnt 13 bands 3 priomap 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+ Sent 167988546 bytes 155835 pkt (dropped 22897, overlimits 0 requeues 0) 
+ backlog 815324b 634p requeues 0
+qdisc netem 30: parent 1:3 limit 1000 rate 20Mbit
+ Sent 163729948 bytes 120144 pkt (dropped 22897, overlimits 0 requeues 0) 
+ backlog 815324b 634p requeues 0
+qdisc noqueue 0: root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+n6_delay 2026-12-14T17:01:32+02:00
+qdisc noqueue 0: root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 8013: root refcnt 13 limit 1000 delay 50ms
+ Sent 323972754 bytes 240808 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+n6_loss 2026-12-14T17:03:26+02:00
+qdisc noqueue 0: root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 8014: root refcnt 13 limit 1000 loss 1%
+ Sent 353404330 bytes 261700 pkt (dropped 2753, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+n6_rate 2026-12-14T17:05:20+02:00
+qdisc noqueue 0: root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 8015: root refcnt 13 limit 1000 rate 20Mbit
+ Sent 158256005 bytes 120095 pkt (dropped 21042, overlimits 0 requeues 0) 
+ backlog 258762b 183p requeues 0
+recovery 2026-12-14T17:07:14+02:00
+qdisc noqueue 0: root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc noqueue 0: root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+FINISHED 2026-12-14T17:09:10+02:00

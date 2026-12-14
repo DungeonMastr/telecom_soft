@@ -1,0 +1,97 @@
+# HELP gnb gNodeBs
+# HELP fivegs_amffunction_mm_confupdate Number of UE Configuration Update commands requested by the AMF
+# HELP fivegs_amffunction_rm_reginitreq Number of initial registration requests received by the AMF
+# HELP fivegs_amffunction_rm_regemergreq Number of emergency registration requests received by the AMF
+# HELP fivegs_amffunction_mm_paging5greq Number of 5G paging procedures initiated at the AMF
+# HELP fivegs_amffunction_rm_regperiodreq Number of periodic registration update requests received by the AMF
+# HELP fivegs_amffunction_mm_confupdatesucc Number of UE Configuration Update complete messages received by the AMF
+# HELP fivegs_amffunction_rm_reginitsucc Number of successful initial registrations at the AMF
+# HELP fivegs_amffunction_amf_authreject Number of authentication rejections sent by the AMF
+# HELP fivegs_amffunction_rm_regmobreq Number of mobility registration update requests received by the AMF
+# HELP amf_session AMF Sessions
+# HELP fivegs_amffunction_rm_regmobsucc Number of successful mobility registration updates at the AMF
+# HELP fivegs_amffunction_amf_authreq Number of authentication requests sent by the AMF
+# HELP fivegs_amffunction_rm_regemergsucc Number of successful emergency registrations at the AMF
+# HELP fivegs_amffunction_mm_paging5gsucc Number of successful 5G paging procedures initiated at the AMF
+# HELP ran_ue RAN UEs
+# HELP fivegs_amffunction_rm_regperiodsucc Number of successful periodic registration update requests at the AMF
+# HELP fivegs_amffunction_rm_regtime Time of registration procedure
+# HELP fivegs_amffunction_rm_registeredsubnbr Number of registered state subscribers per AMF
+# HELP fivegs_amffunction_rm_reginitfail Number of failed initial registrations at the AMF
+# HELP fivegs_amffunction_rm_regmobfail Number of failed mobility registration updates at the AMF
+# HELP fivegs_amffunction_rm_regperiodfail Number of failed periodic registration update requests at the AMF
+# HELP fivegs_amffunction_rm_regemergfail Number of failed emergency registrations at the AMF
+# HELP fivegs_amffunction_amf_authfail Number of authentication failure messages received by the AMF
+# HELP process_max_fds Maximum number of open file descriptors.
+# HELP process_virtual_memory_max_bytes Maximum amount of virtual memory available in bytes.
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# HELP process_open_fds Number of open file descriptors.
+# HELP fivegs_pcffunction_pa_policyamassoreq Number of AM policy association requests
+# HELP fivegs_pcffunction_pa_policyamassosucc Number of successful AM policy associations
+# HELP fivegs_pcffunction_pa_policysmassoreq Number of SM policy association requests
+# HELP fivegs_pcffunction_pa_policysmassosucc Number of successful SM policy associations
+# HELP fivegs_pcffunction_pa_sessionnbr Active Sessions
+# HELP process_max_fds Maximum number of open file descriptors.
+# HELP process_virtual_memory_max_bytes Maximum amount of virtual memory available in bytes.
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# HELP process_open_fds Number of open file descriptors.
+# HELP gn_rx_createpdpcontextreq Received GTPv1C CreatePDPContextRequest messages
+# HELP gn_rx_deletepdpcontextreq Received GTPv1C DeletePDPContextRequest messages
+# HELP gtp1_pdpctxs_active Active GTPv1 PDP Contexts (GGSN)
+# HELP pfcp_peers_active Active PFCP peers
+# HELP fivegs_smffunction_sm_n4sessionreport Number of requested N4 session reports evidented by SMF
+# HELP ues_active Active User Equipments
+# HELP gtp2_sessions_active Active GTPv2 Sessions (PGW)
+# HELP pfcp_sessions_active Active PFCP Sessions
+# HELP s5c_rx_createsession Received GTPv2C CreateSessionRequest messages
+# HELP s5c_rx_deletesession Received GTPv2C DeleteSessionRequest messages
+# HELP gtp_new_node_failed Unable to allocate new GTP (peer) Node
+# HELP s5c_rx_parse_failed Received GTPv2C messages discarded due to parsing failure
+# HELP fivegs_smffunction_sm_n4sessionreportsucc Number of successful N4 session reports evidented by SMF
+# HELP fivegs_smffunction_sm_n4sessionestabreq Number of requested N4 session establishments evidented by SMF
+# HELP bearers_active Active Bearers
+# HELP gn_rx_parse_failed Received GTPv1C messages discarded due to parsing failure
+# HELP gtp_peers_active Active GTP peers
+# HELP gtp_node_gn_rx_parse_failed Received GTPv1C messages discarded due to parsing failure
+# HELP gtp_node_gn_rx_createpdpcontextreq Received GTPv1C CreatePDPContextRequest messages
+# HELP gtp_node_gn_rx_deletepdpcontextreq Received GTPv1C DeletePDPContextRequest messages
+# HELP gtp_node_s5c_rx_parse_failed Received GTPv2C messages discarded due to parsing failure
+# HELP gtp_node_s5c_rx_createsession Received GTPv2C CreateSessionRequest messages
+# HELP gtp_node_s5c_rx_deletesession Received GTPv2C DeleteSessionRequest messages
+# HELP fivegs_smffunction_sm_sessionnbr Active Sessions
+# HELP fivegs_smffunction_sm_pdusessioncreationreq Number of PDU sessions requested to be created by the SMF
+# HELP fivegs_smffunction_sm_pdusessioncreationsucc Number of PDU sessions successfully created by the SMF
+# HELP fivegs_smffunction_sm_qos_flow_nbr Number of QoS flows at the SMF
+# HELP fivegs_smffunction_sm_n4sessionestabfail Number of failed N4 session establishments evidented by SMF
+# HELP fivegs_smffunction_sm_pdusessioncreationfail Number of PDU sessions failed to be created by the SMF
+# HELP process_max_fds Maximum number of open file descriptors.
+# HELP process_virtual_memory_max_bytes Maximum amount of virtual memory available in bytes.
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# HELP process_open_fds Number of open file descriptors.
+# HELP fivegs_ep_n3_gtp_indatapktn3upf Number of incoming GTP data packets on the N3 interface
+# HELP fivegs_ep_n3_gtp_outdatapktn3upf Number of outgoing GTP data packets on the N3 interface
+# HELP fivegs_upffunction_sm_n4sessionestabreq Number of requested N4 session establishments
+# HELP fivegs_upffunction_sm_n4sessionreport Number of requested N4 session reports
+# HELP fivegs_upffunction_sm_n4sessionreportsucc Number of successful N4 session reports
+# HELP fivegs_upffunction_upf_sessionnbr Active Sessions
+# HELP pfcp_peers_active Active PFCP peers
+# HELP fivegs_ep_n3_gtp_indatavolumeqosleveln3upf Data volume of incoming GTP data packets per QoS level on the N3 interface
+# HELP fivegs_ep_n3_gtp_outdatavolumeqosleveln3upf Data volume of outgoing GTP data packets per QoS level on the N3 interface
+# HELP fivegs_upffunction_sm_n4sessionestabfail Number of failed N4 session establishments
+# HELP fivegs_upffunction_upf_qosflows Number of QoS flows of UPF
+# HELP process_max_fds Maximum number of open file descriptors.
+# HELP process_virtual_memory_max_bytes Maximum amount of virtual memory available in bytes.
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# HELP process_open_fds Number of open file descriptors.

@@ -1,0 +1,18 @@
+=== N3 ===
+qdisc prio 1: root refcnt 13 bands 3 priomap 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+ Sent 94857095 bytes 87840 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 30: parent 1:3 limit 1000 delay 50ms
+ Sent 92359068 bytes 67155 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+filter parent 1: protocol ip pref 1 flower chain 0 
+filter parent 1: protocol ip pref 1 flower chain 0 handle 0x1 classid 1:3 
+  eth_type ipv4
+  ip_proto udp
+  dst_ip 172.22.0.8
+  dst_port 2152
+  not_in_hw
+=== N6 ===
+qdisc noqueue 0: root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0

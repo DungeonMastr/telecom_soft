@@ -1,0 +1,13 @@
+17	10.937548000	172.22.0.23	172.22.0.10	InitialUEMessage, Registration request
+19	10.974190000	172.22.0.10	172.22.0.23	SACK (Ack=0, Arwnd=106496) , DownlinkNASTransport, Authentication request
+21	10.975772000	172.22.0.23	172.22.0.10	SACK (Ack=0, Arwnd=106496) , UplinkNASTransport, Authentication failure (Synch failure)
+23	10.984273000	172.22.0.10	172.22.0.23	SACK (Ack=1, Arwnd=106496) , DownlinkNASTransport, Authentication request
+25	10.985444000	172.22.0.23	172.22.0.10	SACK (Ack=1, Arwnd=106496) , UplinkNASTransport, Authentication response
+27	10.991508000	172.22.0.10	172.22.0.23	SACK (Ack=2, Arwnd=106496) , DownlinkNASTransport, Security mode command
+29	10.992738000	172.22.0.23	172.22.0.10	SACK (Ack=2, Arwnd=106496) , UplinkNASTransport
+31	11.027214000	172.22.0.10	172.22.0.23	SACK (Ack=3, Arwnd=106496) , InitialContextSetupRequest
+33	11.027592000	172.22.0.23	172.22.0.10	SACK (Ack=3, Arwnd=106496) , InitialContextSetupResponse
+37	11.228874000	172.22.0.23	172.22.0.10	UplinkNASTransport, UplinkNASTransport
+39	11.229721000	172.22.0.10	172.22.0.23	SACK (Ack=6, Arwnd=106496) , DownlinkNASTransport
+45	11.274955000	172.22.0.10	172.22.0.23	PDUSessionResourceSetupRequest
+49	11.276549000	172.22.0.23	172.22.0.10	PDUSessionResourceSetupResponse

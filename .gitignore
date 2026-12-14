@@ -8,3 +8,40 @@ __pycache__/
 !.env.example
 monitoring/metrics/*.prom
 monitoring/metrics/*.tmp
+
+# Scenario B upstream repository
+scenario-b/docker_open5gs/
+
+# Packet captures and archives
+*.pcap
+*.pcapng
+*.zip
+
+# Private configuration and inspection data
+.env
+.env.*
+!.env.example
+*_inspect.json
+*.backup
+
+# Runtime files
+__pycache__/
+*.pyc
+monitoring/metrics/*.prom
+monitoring/metrics/*.tmp
+
+
+# Windows download metadata
+*:Zone.Identifier
+
+# Duplicate monitoring kit
+monitoring/scenario-b-monitoring-kit/
+
+# Sensitive logs and inspection data
+scenario-b/results/final_state/
+*_inspect.json
+*_startup.log
+*_registration.log
+*_final.log
+nas_messages.txt
+

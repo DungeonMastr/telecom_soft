@@ -1,0 +1,21 @@
+CONTAINER ID   IMAGE                       COMMAND                  CREATED             STATUS             PORTS                                                                              NAMES
+2e554883a165   networkstatic/iperf3        "iperf3 -s"              18 minutes ago      Up 18 minutes      5201/tcp                                                                           p1b-iperf3
+a72ccb1781ed   nginx:alpine                "/docker-entrypoint.…"   18 minutes ago      Up 18 minutes      80/tcp                                                                             p1b-nginx
+3fd5e36f2f1b   docker_ueransim             "/ueransim_image_ini…"   21 minutes ago      Up 21 minutes      4997/udp                                                                           nr_ue
+944bf91af10c   docker_ueransim             "/ueransim_image_ini…"   22 minutes ago      Up 22 minutes      2152/udp, 4997/udp, 38412/sctp                                                     nr_gnb
+5bc2ae1f8633   docker_open5gs              "/open5gs_init.sh"       29 minutes ago      Up 29 minutes      2152/udp, 8805/udp, 9091/tcp                                                       upf
+7ba5f7ba197c   docker_open5gs              "/open5gs_init.sh"       29 minutes ago      Up 29 minutes      3868/sctp, 3868/tcp, 5868/tcp, 2123/udp, 7777/tcp, 8805/udp, 5868/sctp, 9091/tcp   smf
+e626cf92b33e   docker_open5gs              "/open5gs_init.sh"       29 minutes ago      Up 29 minutes      7777/tcp, 9091/tcp, 38412/sctp                                                     amf
+4cdb74af557a   docker_open5gs              "/open5gs_init.sh"       29 minutes ago      Up 29 minutes      7777/tcp                                                                           udr
+e70e45e4bf06   docker_open5gs              "/open5gs_init.sh"       29 minutes ago      Up 29 minutes      7777/tcp, 9091/tcp                                                                 pcf
+83f049fb0892   docker_open5gs              "/open5gs_init.sh"       29 minutes ago      Up 29 minutes      7777/tcp                                                                           bsf
+9d4fd4e5b2f5   docker_open5gs              "/open5gs_init.sh"       29 minutes ago      Up 29 minutes      7777/tcp                                                                           nssf
+b6ae98c90102   docker_open5gs              "/open5gs_init.sh"       29 minutes ago      Up 29 minutes      7777/tcp                                                                           ausf
+fc4eb23766cc   docker_open5gs              "/open5gs_init.sh"       29 minutes ago      Up 29 minutes      7777/tcp                                                                           udm
+8acbb82266a0   docker_open5gs              "/open5gs_init.sh"       29 minutes ago      Up 29 minutes      7777/tcp                                                                           scp
+81533a93941b   docker_open5gs              "/open5gs_init.sh"       29 minutes ago      Up 29 minutes      0.0.0.0:9999->9999/tcp, [::]:9999->9999/tcp                                        webui
+706cc27e0116   docker_open5gs              "/open5gs_init.sh"       29 minutes ago      Up 29 minutes      7777/tcp                                                                           nrf
+ffe8a72c0381   mongo:6.0                   "docker-entrypoint.s…"   29 minutes ago      Up 29 minutes      27017/tcp, 27017/udp                                                               mongo
+bbd774417042   prom/prometheus:latest      "/bin/prometheus --c…"   About an hour ago   Up About an hour   127.0.0.1:9090->9090/tcp                                                           p1-prometheus
+b72b8c95789b   prom/node-exporter:latest   "/bin/node_exporter …"   About an hour ago   Up About an hour   9100/tcp                                                                           p1-node-exporter
+574fb1662e0c   grafana/grafana:latest      "/run.sh"                About an hour ago   Up About an hour   127.0.0.1:3000->3000/tcp                                                           p1-grafana

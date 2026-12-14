@@ -1,0 +1,30 @@
+
+===================================================================
+Protocol Hierarchy Statistics
+Filter: 
+
+sll                                      frames:377002 bytes:397154106
+  ip                                     frames:377002 bytes:397154106
+    sctp                                 frames:488 bytes:55808
+      ngap                               frames:13 bytes:2164
+        sctp                             frames:1 bytes:244
+          ngap                           frames:1 bytes:244
+    udp                                  frames:376514 bytes:397098298
+      pfcp                               frames:440 bytes:29648
+      gtp                                frames:376074 bytes:397068650
+        ip                               frames:376074 bytes:397068650
+          icmp                           frames:160 bytes:23680
+          tcp                            frames:313414 bytes:316299754
+            http                         frames:6 bytes:2947
+              data-text-lines            frames:2 bytes:2024
+                tcp.segments             frames:2 bytes:2024
+            iperf3                       frames:103844 bytes:151979460
+              data                       frames:103807 bytes:151973448
+              iperf3                     frames:4 bytes:480
+                iperf3                   frames:4 bytes:480
+                  iperf3                 frames:4 bytes:480
+            data                         frames:18 bytes:2106
+          udp                            frames:62500 bytes:80745216
+            iperf3                       frames:62500 bytes:80745216
+              data                       frames:62496 bytes:80744832
+===================================================================

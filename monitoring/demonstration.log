@@ -1,0 +1,12 @@
+PHASE 1: Baseline
+2026-12-14T15:20:03+02:00
+PHASE 2: 50 ms delay
+2026-12-14T15:22:00+02:00
+PHASE 3: 1% packet loss
+2026-12-14T15:23:56+02:00
+PHASE 4: 20 Mbps bandwidth limit
+2026-12-14T15:25:53+02:00
+PHASE 5: Recovery
+2026-12-14T15:27:49+02:00
+Experiment completed successfully.
+2026-12-14T15:29:45+02:00

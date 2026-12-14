@@ -1,0 +1,2 @@
+10.20.6.21 from 10.45.0.2 dev uesimtun0 table 1000 uid 0 
+    cache 

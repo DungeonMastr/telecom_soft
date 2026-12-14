@@ -1,0 +1,23 @@
+=== captures/n3_loss_n6.pcap ===
+TCP retransmissions:
+547
+TCP duplicate ACKs:
+2613
+Protocol hierarchy:
+
+===================================================================
+Protocol Hierarchy Statistics
+Filter: 
+
+eth                                      frames:116633 bytes:118769730
+  ip                                     frames:116629 bytes:118769562
+    tcp                                  frames:86252 bytes:81043720
+      iperf3                             frames:55658 bytes:78666452
+        data                             frames:55632 bytes:78663648
+        _ws.short                        frames:2 bytes:783
+        _ws.unreassembled                frames:6 bytes:411
+    udp                                  frames:30377 bytes:37725842
+      iperf3                             frames:30377 bytes:37725842
+        data                             frames:30375 bytes:37725750
+  arp                                    frames:4 bytes:168
+===================================================================

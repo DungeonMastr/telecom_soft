@@ -1,0 +1,50 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying 10.20.6.20:80...
+* socket successfully bound to interface 'uesimtun0'
+* Connected to 10.20.6.20 (10.20.6.20) port 80
+> GET / HTTP/1.1
+> Host: 10.20.6.20
+> User-Agent: curl/8.5.0
+> Accept: */*
+> 
+< HTTP/1.1 200 OK
+< Server: nginx/1.31.11
+< Date: Mon, 14 Dec 2026 14:07:58 GMT
+< Content-Type: text/html
+< Content-Length: 896
+< Last-Modified: Wed, 02 Dec 2026 18:21:47 GMT
+< Connection: keep-alive
+< ETag: "6b1061bb-380"
+< Accept-Ranges: bytes
+< 
+{ [896 bytes data]
+100   896  100   896    0     0   122k      0 --:--:-- --:--:-- --:--:--  145k
+* Connection #0 to host 10.20.6.20 left intact
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to nginx!</title>
+<style>
+html { color-scheme: light dark; }
+body { width: 35em; margin: 0 auto;
+font-family: Tahoma, Verdana, Arial, sans-serif; }
+</style>
+</head>
+<body>
+<h1>Welcome to nginx!</h1>
+<p>If you see this page, nginx is successfully installed and working.
+Further configuration is required for the web server, reverse proxy, 
+API gateway, load balancer, content cache, or other features.</p>
+
+<p>For online documentation and support please refer to
+<a href="https://nginx.org/">nginx.org</a>.<br/>
+To engage with the community please visit
+<a href="https://community.nginx.org/">community.nginx.org</a>.<br/>
+For enterprise grade support, professional services, additional 
+security features and capabilities please refer to
+<a href="https://f5.com/nginx">f5.com/nginx</a>.</p>
+
+<p><em>Thank you for using nginx.</em></p>
+</body>
+</html>
