@@ -1,0 +1,150 @@
+=== SYSTEM ===
+Linux DESKTOP-OQIQOBO 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2
+Docker Compose version 2.40.3+ds1-0ubuntu1~24.04.1
+=== NAMESPACES ===
+core (id: 2)
+access (id: 1)
+ue (id: 0)
+=== NETWORK CONFIGURATION ===
+--- ue ---
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ue0@if10         UP             10.0.1.10/24 fe80::3454:1ff:fe29:e38d/64 
+default via 10.0.1.1 dev ue0 
+10.0.1.0/24 dev ue0 proto kernel scope link src 10.0.1.10 
+--- access ---
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+acc0@if11        UP             10.0.1.1/24 fe80::48fa:eaff:feec:f74/64 
+acc1@if12        UP             10.0.2.1/24 fe80::18ea:41ff:fe25:9c61/64 
+default via 10.0.2.2 dev acc1 
+10.0.1.0/24 dev acc0 proto kernel scope link src 10.0.1.1 
+10.0.2.0/24 dev acc1 proto kernel scope link src 10.0.2.1 
+--- core ---
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+core0@if13       UP             10.0.2.2/24 fe80::5c24:5aff:fe7d:16fb/64 
+core1@if14       UP             10.0.3.2/24 fe80::a8db:13ff:fe49:5bf/64 
+default via 10.0.3.1 dev core1 
+10.0.1.0/24 via 10.0.2.1 dev core0 
+10.0.2.0/24 dev core0 proto kernel scope link src 10.0.2.2 
+10.0.3.0/24 dev core1 proto kernel scope link src 10.0.3.2 
+=== HOST ROUTING ===
+default via 192.168.112.1 dev eth0 proto kernel 
+10.0.1.0/24 via 10.0.3.2 dev p1host 
+10.0.2.0/24 via 10.0.3.2 dev p1host 
+10.0.3.0/24 dev p1host proto kernel scope link src 10.0.3.1 
+10.0.4.0/24 dev p1br proto kernel scope link src 10.0.4.1 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+172.18.0.0/16 dev br-b00fcaea8159 proto kernel scope link src 172.18.0.1 
+192.168.112.0/20 dev eth0 proto kernel scope link src 192.168.124.133 
+=== DOCKER ===
+CONTAINER ID   IMAGE                       COMMAND                  CREATED          STATUS          PORTS                      NAMES
+bbd774417042   prom/prometheus:latest      "/bin/prometheus --c…"   14 minutes ago   Up 14 minutes   127.0.0.1:9090->9090/tcp   p1-prometheus
+b72b8c95789b   prom/node-exporter:latest   "/bin/node_exporter …"   14 minutes ago   Up 14 minutes   9100/tcp                   p1-node-exporter
+574fb1662e0c   grafana/grafana:latest      "/run.sh"                14 minutes ago   Up 14 minutes   127.0.0.1:3000->3000/tcp   p1-grafana
+9b66f0f54f0d   networkstatic/iperf3        "iperf3 -s"              3 hours ago      Up 3 hours      5201/tcp                   p1-iperf3
+b337342634a0   nginx:alpine                "/docker-entrypoint.…"   3 hours ago      Up 3 hours      80/tcp                     p1-nginx
+[
+    {
+        "Name": "p1-data",
+        "Id": "c17c17e6b54de0e6aff70b05e40351f5006790e36ec8fa96a2520e5761d809e3",
+        "Created": "2026-12-14T12:17:00.841374078+02:00",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": {},
+            "Config": [
+                {
+                    "Subnet": "10.0.4.0/24",
+                    "IPRange": "",
+                    "Gateway": "10.0.4.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {
+            "com.docker.network.bridge.gateway_mode_ipv4": "nat-unprotected",
+            "com.docker.network.bridge.name": "p1br"
+        },
+        "Labels": {},
+        "Containers": {
+            "9b66f0f54f0d7784bc61d751316cd3911616e6e46513823e7a71ba4f4509f32a": {
+                "Name": "p1-iperf3",
+                "EndpointID": "1bd7fce537615ad738c8078d4db03abdba3a31a3dc21d6b91ded3cca9af7d766",
+                "MacAddress": "2e:50:7a:1a:d0:51",
+                "IPv4Address": "10.0.4.20/24",
+                "IPv6Address": ""
+            },
+            "b337342634a0d159f6348af63dc806f96892ef270a6953efdc7202d8548bf351": {
+                "Name": "p1-nginx",
+                "EndpointID": "b1543405b580433fb4530e3e4d54c27037ee2efe0b3b090729711cf5b612a349",
+                "MacAddress": "92:9e:9b:cf:60:64",
+                "IPv4Address": "10.0.4.10/24",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "10.0.4.0/24": {
+                        "IPsInUse": 5,
+                        "DynamicIPsAvailable": 251
+                    }
+                }
+            }
+        }
+    }
+]
+=== LISTENING PORTS ===
+--- p1-nginx ---
+Netid State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                         
+udp   UNCONN 0      0         127.0.0.11:60914      0.0.0.0:*    users:(("dockerd",pid=1550,fd=31))                                                                                                                                                                                                                                                                                             
+tcp   LISTEN 0      511          0.0.0.0:80         0.0.0.0:*    users:(("nginx",pid=4071,fd=6),("nginx",pid=4070,fd=6),("nginx",pid=4069,fd=6),("nginx",pid=4068,fd=6),("nginx",pid=4067,fd=6),("nginx",pid=4066,fd=6),("nginx",pid=4065,fd=6),("nginx",pid=4064,fd=6),("nginx",pid=4063,fd=6),("nginx",pid=4062,fd=6),("nginx",pid=4061,fd=6),("nginx",pid=4060,fd=6),("nginx",pid=3989,fd=6))
+tcp   LISTEN 0      4096      127.0.0.11:46699      0.0.0.0:*    users:(("dockerd",pid=1550,fd=32))                                                                                                                                                                                                                                                                                             
+tcp   LISTEN 0      511             [::]:80            [::]:*    users:(("nginx",pid=4071,fd=7),("nginx",pid=4070,fd=7),("nginx",pid=4069,fd=7),("nginx",pid=4068,fd=7),("nginx",pid=4067,fd=7),("nginx",pid=4066,fd=7),("nginx",pid=4065,fd=7),("nginx",pid=4064,fd=7),("nginx",pid=4063,fd=7),("nginx",pid=4062,fd=7),("nginx",pid=4061,fd=7),("nginx",pid=4060,fd=7),("nginx",pid=3989,fd=7))
+--- p1-iperf3 ---
+Netid State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                            
+udp   UNCONN 0      0         127.0.0.11:47861      0.0.0.0:*    users:(("dockerd",pid=1550,fd=39))
+tcp   LISTEN 0      4096      127.0.0.11:38431      0.0.0.0:*    users:(("dockerd",pid=1550,fd=40))
+tcp   LISTEN 0      4096               *:5201             *:*    users:(("iperf3",pid=4115,fd=3))  
+=== FIREWALL ===
+Chain DOCKER-USER (1 references)
+ pkts bytes target     prot opt in     out     source               destination         
+4005K  209M ACCEPT     0    --  p1br   p1host  10.0.4.0/24          10.0.1.0/24          ctstate RELATED,ESTABLISHED
+5927K  207G ACCEPT     0    --  p1host p1br    10.0.1.0/24          10.0.4.0/24         
+=== ICMP ===
+PING 10.0.4.10 (10.0.4.10) 56(84) bytes of data.
+64 bytes from 10.0.4.10: icmp_seq=1 ttl=61 time=0.084 ms
+64 bytes from 10.0.4.10: icmp_seq=2 ttl=61 time=0.088 ms
+64 bytes from 10.0.4.10: icmp_seq=3 ttl=61 time=0.257 ms
+64 bytes from 10.0.4.10: icmp_seq=4 ttl=61 time=0.135 ms
+
+--- 10.0.4.10 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 2998ms
+rtt min/avg/max/mdev = 0.084/0.141/0.257/0.069 ms
+=== TRACEROUTE ===
+traceroute to 10.0.4.10 (10.0.4.10), 6 hops max, 60 byte packets
+ 1  10.0.1.1  0.528 ms  0.017 ms  0.017 ms
+ 2  10.0.2.2  0.189 ms  0.022 ms  0.042 ms
+ 3  10.0.3.1  0.275 ms  0.028 ms  0.021 ms
+ 4  10.0.4.10  0.095 ms  0.116 ms  0.081 ms
+=== HTTP ===
+HTTP/1.1 200 OK
+Server: nginx/1.31.11
+Date: Mon, 14 Dec 2026 13:14:23 GMT
+Content-Type: text/html
+Content-Length: 896
+Last-Modified: Wed, 02 Dec 2026 18:21:47 GMT
+Connection: keep-alive
+ETag: "6b1061bb-380"
+Accept-Ranges: bytes
+
+=== END ===

@@ -1,0 +1,10 @@
+*.pcap
+*.pcapng
+*.zip
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+monitoring/metrics/*.prom
+monitoring/metrics/*.tmp
